@@ -11,7 +11,7 @@
 <project path="vendor/variscite/imx-mkimage" name="imx-mkimage" remote="var-github" revision="48ff2ef85b43cac920d8c0144880a37a42c48ced" />
 <project path="vendor/variscite/imx-oei" name="imx-oei" remote="var-github" revision="539ab0759cdf8aa658d26ccb095333a87a0ab925" />
 <project path="vendor/variscite/imx-sm" name="imx-sm" remote="var-github" revision="065d8e39dab61ead9023f5be3f12e7e47c16351a" />
-<project path="vendor/variscite/kernel_imx" name="linux-imx" remote="var-github" revision="6ffd57bedf7ab16cc0b93799f354126274d86673" />
+<project path="vendor/variscite/kernel_imx" name="linux-imx" remote="var-github" revision="f262d3555817c4881a59ffb24fb08961f5695273" />
 <project path="device/variscite" name="MX6x-android" remote="var-github" revision="203568be6c0e161b9b490731c96dfa83e570ba75" >
   <linkfile dest="var-start-container.sh" src="var-start-container.sh"/>
   <linkfile dest="var-create-release-package.sh" src="var-create-release-package.sh"/>
