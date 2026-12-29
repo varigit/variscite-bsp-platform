@@ -20,20 +20,20 @@
   <remote name="mender"      fetch="https://github.com/mendersoftware"/>
   <remote name="variscite"   fetch="https://github.com/varigit"/>
 
-  <project name="poky"                       remote="yp-gh"         path="sources/poky"                       revision="3a3d07f625aee7b87ea1026526b756447c357652" upstream="scarthgap"/>
-  <project name="meta-openembedded"          remote="oe"            path="sources/meta-openembedded"          revision="0f00f8b9a21950640da8c5707343e5540133f86e" upstream="scarthgap"/>
+  <project name="poky"                       remote="yp-gh"         path="sources/poky"                       revision="682da15addebe9292c26e9d0f3877fd2712fa7b5" upstream="scarthgap"/>
+  <project name="meta-openembedded"          remote="oe"            path="sources/meta-openembedded"          revision="4cfdccb464215941c86909ed2539908d6e264adb" upstream="scarthgap"/>
   <project name="meta-clang"                 remote="kraj"          path="sources/meta-clang"                 revision="cc29beb210ab94eacc53bbd67e287e4e33ede342" upstream="scarthgap"/>
 
-  <project name="meta-freescale"             remote="community"     path="sources/meta-freescale"             revision="e82db4ef75d390cd9e4a06b8caf0f67668ddea94" upstream="scarthgap"/>
+  <project name="meta-freescale"             remote="community"     path="sources/meta-freescale"             revision="945dcd1c0c8684e6482cbf44c6b52be3c1c9ef87" upstream="scarthgap"/>
   <project name="meta-freescale-3rdparty"    remote="community"     path="sources/meta-freescale-3rdparty"    revision="ce10c065119c2d4e359235c77aae7e0d843533ef" upstream="scarthgap"/>
   <project name="meta-freescale-distro"      remote="community"     path="sources/meta-freescale-distro"      revision="2642b34e4c66ec1419e7f3a7a77a20b09e49e26b" upstream="scarthgap"/>
 
   <project name="meta-arm"                   remote="yp"            path="sources/meta-arm"                   revision="0a4b911d9fd63ab29c4532a907fae3282dbdcfe4" upstream="scarthgap"/>
   <project name="meta-qt6"                   remote="variscite"     path="sources/meta-qt6"                   revision="6af12321a16f97135b078170e931ea111dd74337" upstream="6.8-var01"/>
   <project name="meta-browser"               remote="ossystems"     path="sources/meta-browser"               revision="dc31889c0899971def535dc1c040edf18bc16691"/>
-  <project name="meta-security"              remote="yp"            path="sources/meta-security"              revision="b13f1705d723650de61277670c8a76aadea4cfdd" upstream="scarthgap"/>
-  <project name="meta-timesys"               remote="timesys"       path="sources/meta-timesys"               revision="a191228295bdea40be7b8749482f6438db7ab5b8" upstream="scarthgap"/>
-  <project name="meta-virtualization"        remote="yp"            path="sources/meta-virtualization"        revision="ee1ec1ee542389a3fc3692fdd232f9dd86c849a5" upstream="scarthgap"/>
+  <project name="meta-security"              remote="yp"            path="sources/meta-security"              revision="12c1ddce4f839e37fd0de32f51edaf932c039286" upstream="scarthgap"/>
+  <project name="meta-timesys"               remote="timesys"       path="sources/meta-timesys"               revision="5554022dc858d083bf2f594a6370c819a4f3875b" upstream="scarthgap"/>
+  <project name="meta-virtualization"        remote="yp"            path="sources/meta-virtualization"        revision="d14f92df630ea4d7e77b1fc0504c837db9c72611" upstream="scarthgap"/>
 
   <project name="meta-imx" remote="imx" path="sources/meta-imx" revision="refs/tags/rel_imx_6.6.52_2.2.2" upstream="scarthgap-6.6.52-2.2.2">
      <linkfile src="tools/imx-setup-release.sh" dest="imx-setup-release.sh"/>
@@ -42,13 +42,13 @@
   <project name="meta-nxp-connectivity" remote="imx" path="sources/meta-nxp-connectivity" revision="refs/tags/rel_imx_6.6.52_2.2.0" upstream="imx_matter_2024_q3-post"/>
   <project name="meta-nxp-demo-experience" remote="imx-support" path="sources/meta-nxp-demo-experience" revision="refs/tags/rel_imx_6.6.52_2.2.0" upstream="scarthgap-6.6.52-2.2.0"/>
 
-  <project name="meta-swupdate"              remote="sbabic"        path="sources/meta-swupdate"              revision="7da41c5f2eb58c95cf5b312cf0b34fdfc7bb1e4e" upstream="scarthgap"/>
+  <project name="meta-swupdate"              remote="sbabic"        path="sources/meta-swupdate"              revision="05e52ecc5fa4d3d0f793aae9ed4bee63d05997b9" upstream="scarthgap"/>
   <project name="meta-mender"                remote="mender"        path="sources/meta-mender"                revision="c3064a2767be4779589bd276079d7bb535dcb481" upstream="scarthgap"/>
   <project name="meta-variscite-bsp-common"  remote="variscite"     path="sources/meta-variscite-bsp-common"  revision="68d4cb9e6793539e370db340d6e8935a48442df1" upstream="scarthgap_6.6.52-2.2.2_var01"/>
-  <project name="meta-variscite-bsp-imx"     remote="variscite"     path="sources/meta-variscite-bsp-imx"     revision="775f71f424e7522deba012e5b131ec39d9597ced" upstream="scarthgap_6.6.52-2.2.2_var01"/>
+  <project name="meta-variscite-bsp-imx"     remote="variscite"     path="sources/meta-variscite-bsp-imx"     revision="6ea6c7920877b8f47c42f1146d8a305284191144" upstream="scarthgap_6.6.52-2.2.2_var01"/>
   <project name="meta-variscite-hab"         remote="variscite"     path="sources/meta-variscite-hab"         revision="3851defb51a1d7f6f92b4ec366310126863f0be7" upstream="scarthgap_6.6.52-2.2.2_var01"/>
   <project name="meta-variscite-sdk-common"  remote="variscite"     path="sources/meta-variscite-sdk-common"  revision="7b45393620f4496b4dfac1b5a71245377a8ccbde" upstream="scarthgap_6.6.52-2.2.2_var01"/>
-  <project name="meta-variscite-sdk-imx"     remote="variscite"     path="sources/meta-variscite-sdk-imx"     revision="ffbdd43e4cdc2d1aa9166b32b68ac7453b9cdcf6" upstream="scarthgap_6.6.52-2.2.2_var01">
+  <project name="meta-variscite-sdk-imx"     remote="variscite"     path="sources/meta-variscite-sdk-imx"     revision="84270b15f3a4ec80237a8497e757c3fe31ec6d7b" upstream="scarthgap_6.6.52-2.2.2_var01">
     <linkfile src="scripts/var-setup-release.sh"   dest="var-setup-release.sh"/>
   </project>
   <project name="variscite-bsp-base"         remote="variscite"     path="sources/base"                       revision="4cc5a1a744e1e70bc488875eeb12f56801f30672" upstream="scarthgap_6.6.52-2.2.2_var01">
